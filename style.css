@@ -1,0 +1,93 @@
+body {
+  margin: 0 40px;
+  font-family: "Times New Roman", Times, serif;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Header image */
+.header-image img {
+  width: 100%;
+  max-width: 1024px;
+  height: auto;
+  display: block;
+}
+
+h1 {
+  color: #5a4a6e;
+  font-size: 1.6em;
+  margin-top: 16px;
+}
+
+h2 {
+  font-size: 1.1em;
+  margin-top: 20px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #999999;
+}
+
+/* Regular paragraphs */
+.text-block p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+/* CLASS: two paragraphs styled differently */
+.feature {
+  color: #1a1aa6;
+  font-style: italic;
+}
+
+/* Gallery images, stacked */
+.gallery img {
+  display: block;
+  width: 300px;
+  height: auto;
+  margin-bottom: 6px;
+}
+
+.note {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.75em;
+  color: #666666;
+}
+
+/* ID: research highlight */
+#research-highlight {
+  border-left: 4px solid #5a4a6e;
+  padding: 4px 14px;
+  margin: 20px 0;
+}
+
+#research-highlight p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  font-weight: bold;
+}
+
+/* ID: key takeaways */
+#key-takeaways {
+  background-color: #999a5c;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+#key-takeaways h3 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#key-takeaways p {
+  font-size: 0.9em;
+}
+
+.sources {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.85em;
+  margin-bottom: 30px;
+}
